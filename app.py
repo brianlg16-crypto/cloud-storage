@@ -67,6 +67,10 @@ def hash_password(password: str) -> str:
 def health():
     return jsonify({"status": "ok"}), 200
 
+@app.get("/")
+def index():
+    return send_from_directory(os.path.dirname(__file__), "index.html")
+
 
 # ---------------------------------------------------------------------------
 # Auth routes

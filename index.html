@@ -487,7 +487,7 @@
 </div>
 
 <script>
-const API = 'http://127.0.0.1:5000';
+const API = '';
 let token = localStorage.getItem('cs_token');
 let currentUser = localStorage.getItem('cs_user');
 let activeTab = 'login';
@@ -658,7 +658,7 @@ async function uploadFile(file) {
   bar.style.width = '0%';
   pct.textContent = '0%';
 
-  // Animate progress (XHR for real progress)
+  
   const xhr = new XMLHttpRequest();
   const form = new FormData();
   form.append('file', file);
