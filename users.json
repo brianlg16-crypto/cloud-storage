@@ -1,0 +1,8 @@
+{
+  "alice": {
+    "password_hash": "05926fd3e6ec8c13c5da5205b546037bdcf861528e0bdb22e9cece29e567a1bc"
+  },
+  "Brian": {
+    "password_hash": "c2b5d41a2de1433bd2a3549ad7c7ba6bf35970393e464031a0950c43e6f41255"
+  }
+}
